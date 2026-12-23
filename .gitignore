@@ -1,0 +1,16 @@
+# The pinned benchmark checkout, its virtual environment and local runs
+/.runtime/
+/runs/
+**/results.json
+*.log
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.idea/
+.vscode/
+.DS_Store
